@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 056df24ead7872545a8b98eb07d78419, type: 3}
+  m_Name: ClockLevelData
+  m_EditorClassIdentifier: Assembly-CSharp::CrazyRepair.Clock.LevelData
+  levelName: 'Level 2: Twin-Bell Alarm Clock'
+  levelIndex: 1
+  brokenModel: {fileID: 8571472201583959596, guid: 6a3efb8524990d047ad25c37c6610765, type: 3}
+  correctModel: {fileID: 2191255284814017977, guid: c8856f8f8a66f7a45b666f1c3c16b3e5, type: 3}
+  brokenExplodedModel: {fileID: 6588387470277045890, guid: 3ae4aec78737e704e93f37acd2440b56, type: 3}
+  correctExplodedModel: {fileID: 3515365419681272866, guid: ec6f56b89aef3bc44bce717e7908580c, type: 3}
+  casingDirtOverlay: {fileID: 2800000, guid: d2f0e964c94181747be239c6b9a09f70, type: 3}
+  defects:
+  - id: hand_minute
+    displayName: Straighten Minute Hand
+    targetNodeName: Hand_Minute
+    startsCompleted: 0
+  - id: hand_second
+    displayName: Repair Second Hand
+    targetNodeName: Hand_Second
+    startsCompleted: 0
+  - id: gear_5
+    displayName: Seat & Mesh Gear 5
+    targetNodeName: Gear_5
+    startsCompleted: 0
+  - id: mainspring
+    displayName: Reconnect & Wind Mainspring
+    targetNodeName: Mainspring
+    startsCompleted: 0
+  - id: bell_right
+    displayName: Fix Right Bell & Stud
+    targetNodeName: Bell_Right
+    startsCompleted: 0
+  - id: hammer
+    displayName: Straighten & Test Hammer
+    targetNodeName: Hammer
+    startsCompleted: 0
+  - id: leg_right
+    displayName: Straighten Right Leg
+    targetNodeName: Leg_Right
+    startsCompleted: 0
+  - id: glass
+    displayName: Replace Cracked Glass
+    targetNodeName: Glass
+    startsCompleted: 0
+  parStarsSeconds: {x: 180, y: 120, z: 75}
+  targetFrameRate: 60

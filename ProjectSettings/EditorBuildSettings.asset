@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/HomeScene.unity
+    guid: debdbd2421acb564ba43cd535febe09c
+  - enabled: 1
+    path: Assets/Scenes/WorkshopScene.unity
+    guid: 7f4762cab00187646a115ee043b2f757
+  - enabled: 1
+    path: Assets/Scenes/ReassembleScene.unity
+    guid: fe0bba9ffe93924488dfd6bf522de237
+  - enabled: 1
+    path: Assets/Scenes/ClockGameScene.unity
+    guid: 75d2a7916177e5d40a6d34da2327c6bc
+  - enabled: 1
+    path: Assets/Scenes/NewReassemble.unity
+    guid: cd31d9d4300ede54a9fd1108dc6d665e
+  - enabled: 1
+    path: Assets/Scenes/RadioGameScene.unity
+    guid: d2f3df70136da2e459896e117888428d
+  - enabled: 1
+    path: Assets/Scenes/ReassembleScene_BackupTest.unity
+    guid: 6662bbc40aef414f88e8ae92cf96dbe3
+  m_configObjects:
+    com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
